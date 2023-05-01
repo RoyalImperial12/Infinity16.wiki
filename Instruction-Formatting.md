@@ -1,7 +1,6 @@
-# Formatting
 Instructions in iISA are mostly 32-bits in width, outside of Group 0 whom is variable length between 16 and 32-bits, with the first Operand being of static formatting while the second Operand is subject to change depending on the group selected in the first Operand.
 Instruction fields fill up from the Least Significant Bit.
-## Operand 1
+# Operand 1
 |W|0|C|I|0|COND|OPCODE|OPG|
 |-|-|-|-|-|-|-|-|
 
@@ -18,7 +17,7 @@ A 4-bit field that denotes the instruction within the Operation Group to execute
 ### OPG (Operation Group)
 A 3-bit field that denotes the instruction group to execute from.
 
-## Groups and Operand 2
+# Groups and Operand 2
 <details>
 <summary> Group 0 </summary>
 This group has no predetermined Operand 2, it is instead handled on an instruction-to-instruction basis with a pseudo-second Operand created from a Word Memory read.
