@@ -2,6 +2,8 @@ iISA is a Store-Load-type RISC-like, meaning that data needs to be loaded and st
 
 It has dedicated Stack Registers, with the Stack being Descending meaning that the Stack Memory Address is calculated as: ```BP - SP```.
 
+Memory sizes are configured in the same way as x86, with Byte being 8-bits, Word being 16-bits, Double Word (DWord) being 32-bits and Quad Word (QWord) being 64-bits.
+
 # General-Use Registers
 iISA has 12 General-Use Registers, labelled R1 through R12; all 16-bits in width.
 
