@@ -8,11 +8,11 @@ Memory sizes are configured in the same way as x86, with Byte being 8-bits, Word
 iISA has 12 General-Use Registers, labelled R1 through R12; all 16-bits in width.
 
 # Pointer Registers
-iISA has 3 Pointer Registers, two are 20-bits wide, to match the address bus, and except one is 16-bit.
+iISA has 3 Pointer Registers, two are 24-bits wide, to match the address bus, and except one is 16-bit.
 ### IP (Instruction Pointer)
-Points to the next instruction. This register is **20-bits wide** as this points to a physical memory address.
+Points to the next instruction. This register is **24-bits wide** as this points to a physical memory address.
 ### BP (Base Pointer)
-Points to the base of the Stack. This register is **20-bits wide** as this points to a physical memory address.
+Points to the base of the Stack. This register is **24-bits wide** as this points to a physical memory address.
 ### SP (Stack Pointer)
 Points to the top of the Stack via offset. This register is **16-bits wide**.
 
