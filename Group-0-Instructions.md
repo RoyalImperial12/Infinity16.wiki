@@ -1,6 +1,8 @@
+
+***
 ## Introduction
 **Group 0** is a non-conforming Group, instructions in this group have no predetermined 2nd Operand, instead varying between instructions, leading to the few 16-bit instructions in the ISA, which are **EI**, **DI** and **NOP**.
-
+## Instructions
 <details>
 <summary> NOP </summary>
 <b>OpCode:</b> 0x0 <br>
@@ -20,4 +22,47 @@
 <summary> INT </summary>
 <b>OpCode:</b> 0x3 <br>
 <b>INT</b>errupt, triggers an interrupt of 8-bit value specified.
+</details>
+<details>
+<summary> IN </summary>
+<b>OpCode:</b> 0x4 <br>
+<b>IN</b>, fetches data from Input Port specified and places it in register specified in second operand. <br>
+<b> Second Operand: </b> <br>
+<table>
+<tr><td><b>DST</b></td><td><b>HL</b></td><td><b>PORT</b></td></tr>
+</table>
+</details>
+<details>
+<summary> OUT </summary>
+<b>OpCode:</b> 0x5 <br>
+<b>OUT</b>, fetches data from register specified and sends it to Output Port. <br>
+<b> Second Operand: </b> <br>
+<table>
+<tr><td><b>SRC</b></td><td><b>HL</b></td><td><b>PORT</b></td></tr>
+</table>
+</details>
+<details>
+<summary> JMP </summary>
+<b>OpCode:</b> 0x6 <br>
+<b>J</b>u<b>MP</b>, jumps straight to address given.
+</details>
+<details>
+<summary> CLL </summary>
+<b>OpCode:</b> 0x7 <br>
+<b>C</b>a<b>LL</b>, jumps straight to address given and pushes current value of IP to Stack.
+</details>
+<details>
+<summary> RET </summary>
+<b>OpCode:</b> 0x8 <br>
+<b>RET</b>urn, pops IP from Stack and jumps back to that address.
+</details>
+<details>
+<summary> HLT </summary>
+<b>OpCode:</b> 0x9 <br>
+<b>H</b>a<b>LT</b>, stops CPU execution. Currently there is no resume function in the Emulator, but this is intended to be done via an Interrupt.
+</details>
+<details>
+<summary> RST </summary>
+<b>OpCode:</b> 0xA <br>
+<b>R</b>e<b>S</b>e<b>T</b>, sets IP back to 0x0.
 </details>
