@@ -13,3 +13,6 @@ Points to the next instruction. This register is **20-bits wide** as this points
 Points to the base of the Stack. This register is **20-bits wide** as this points to a physical memory address.
 ### SP (Stack Pointer)
 Points to the top of the Stack via offset. This register is **16-bits wide**.
+
+# Flag Register
+The Flag Register is *16-bits wide** but only consists of 4 flags as of iISAv1, them being **C**arry, **Z**ero, **S**ign, **O**verflow and **I**nterrupt, with this flags being utilised in instructions in a similar style to ARM via the use of a condition field.
