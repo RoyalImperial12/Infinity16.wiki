@@ -12,4 +12,4 @@ Points to the next instruction. This register is **20-bits wide** as this points
 ### BP (Base Pointer)
 Points to the base of the Stack. This register is **20-bits wide** as this points to a physical memory address.
 ### SP (Stack Pointer)
-Points to the top of the Stack via offset. This register is **16-bits wide** as this forms the address of the Stack Top via subtraction from the Base Pointer.
+Points to the top of the Stack via offset. This register is **16-bits wide**.
