@@ -49,7 +49,7 @@
 <details>
 <summary> CLL </summary>
 <b>OpCode:</b> 0x7 <br>
-<b>C</b>a<b>LL</b>, jumps straight to address given and pushes current value of IP to Stack.
+<b>C</b>a<b>LL</b>, pushes current value of IP to Stack and jumps straight to address given.
 </details>
 <details>
 <summary> RET </summary>
