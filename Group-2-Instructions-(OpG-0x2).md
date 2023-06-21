@@ -62,10 +62,10 @@ Logical <b>XOR</b>, Logical XORs two Register values or Immediates and stores th
 <details>
 <summary>INC</summary>
 <b>OpCode: </b>0xb<br>
-<b>INC</b>rement, increments the Register specified and stores the result in the main register, or in a different register if specified.
+<b>INC</b>rement, increments the Register specified and stores the result in the main register.
 </details>
 <details>
 <summary>DCR</summary>
 <b>OpCode: </b>0xc<br>
-<b>D</b>e<b>CR</b>ement, decrements the Register specified and stores the result in the main register, or in a different register if specified.
+<b>D</b>e<b>CR</b>ement, decrements the Register specified and stores the result in the main register.
 </details>
