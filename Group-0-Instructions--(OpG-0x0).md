@@ -44,12 +44,12 @@
 <details>
 <summary> JMP </summary>
 <b>OpCode:</b> 0x6 <br>
-<b>J</b>u<b>MP</b>, jumps straight to address given.
+<b>J</b>u<b>MP</b>, jumps straight to address given or an offset address if Immediate is given.
 </details>
 <details>
 <summary> CLL </summary>
 <b>OpCode:</b> 0x7 <br>
-<b>C</b>a<b>LL</b>, pushes current value of IP to Stack and jumps straight to address given.
+<b>C</b>a<b>LL</b>, pushes current value of IP to Stack and jumps straight to address given or an offset address if Immediate is given.
 </details>
 <details>
 <summary> RET </summary>
